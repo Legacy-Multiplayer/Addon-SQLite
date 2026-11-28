@@ -51,7 +51,7 @@ assert(queryDatabase(database, "SELECT name, money FROM accounts WHERE name = ? 
 
 ## transactionDatabase(databaseId, statements, callback?)
 
-Queues 1–128 writes atomically. Each statement is `{sql = "...", parameters = {...}}`; parameters may be omitted. A statement failure or failed commit rolls back the transaction. Queries and RETURNING are not supported here.
+Queues 1â€“128 writes atomically. Each statement is `{sql = "...", parameters = {...}}`; parameters may be omitted. A statement failure or failed commit rolls back the transaction. Queries and RETURNING are not supported here.
 
 Return: request ID or `false, errorMessage`. Callback result on success is an array of per-statement `{changes, lastInsertRowId}` tables.
 
